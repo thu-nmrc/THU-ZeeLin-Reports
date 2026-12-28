@@ -1,5 +1,15 @@
 [
     {
+        "id": "verifier-anchored-benchmark-study",
+        "title": "Verifier-Anchored AI-Assisted Algorithm Discovery Across Public Benchmarks",
+        "version": "1.0",
+        "date": "2026-12",
+        "category": "AI Agent",
+        "abstract": "How much better is a first-place result? On a robotic arm task, accuracy rose from 89.33% to 93.25%. Yuguo Luo and Yang Shen examine which gains readers can verify using public predictions, point sets, packing layouts and leaderboard scores from OpenML, MinMax Arena, Shape Packing and ALPS-Bench. The Chinese manuscript includes an English abstract and links to the code and data.\n\n《受验证器锚定的跨任务人工智能辅助算法实证研究》\n罗雨果、沈阳（清华大学）比较了四个平台的公开结果。在机械臂任务的 8,192 个样本中，新模型比此前最佳运行多判对 321 条。手稿首页附代码与复现材料链接。",
+        "coverUrl": "https://placehold.co/800x600/660874/FFFFFF/png?text=AI+Agent+1.0",
+        "pdfUrl": "./AI Agent/Verifier-Anchored-Benchmark-Study.pdf"
+    },
+    {
         "id": "ai-based-self-evolving-organization",
         "title": "AI-Based Self-Evolving Organization",
         "version": "1.0",
